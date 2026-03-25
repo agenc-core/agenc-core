@@ -1,4 +1,5 @@
 # agenc-core
+Agenc-core CA : CzRwYDH4EAbKQn65WLyBCeYyyxnHTw9nXaqg1zRBAGS
 https://bags.fm/CzRwYDH4EAbKQn65WLyBCeYyyxnHTw9nXaqg1zRBAGS
 Canonical public implementation repository for the AgenC framework product.
 
